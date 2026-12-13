@@ -1,2 +1,1 @@
-# from-prep-to-profit-ba
-From Prep to Profit: Simulated Business Analyst case study reducing food waste and food cost at La Chambre Royale
+Work in progress: simulated Business Analyst case study (La Chambre Royale — fictional restaurant, simulated data).
