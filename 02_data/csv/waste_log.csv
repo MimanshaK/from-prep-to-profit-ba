@@ -1,0 +1,245 @@
+waste_id,waste_date,stage,item_id,waste_qty,waste_cost_inr,reason_code,logged_by,week_no,period
+WST-0001,2026-10-19,Daily Prep,ING-013,1.68,87.36,Over-prep,Head Chef,1,Baseline
+WST-0002,2026-10-19,Close,ING-005,1.71,957.6,Spoilage/FIFO,Cooks & Helpers,1,Baseline
+WST-0003,2026-10-19,Close,ING-011,0.73,80.3,Spoilage/FIFO,Cooks & Helpers,1,Baseline
+WST-0004,2026-10-19,Daily Prep,ING-001,1.52,425.6,Over-prep,Head Chef,1,Baseline
+WST-0005,2026-10-19,Cooking/Portioning,ING-008,1.3,156.0,Burnt/Remake,Cooks & Helpers,1,Baseline
+WST-0006,2026-10-20,Storage,ING-004,0.79,189.6,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0007,2026-10-20,Close,ING-007,1.2,48.0,Spoilage/FIFO,Cooks & Helpers,1,Baseline
+WST-0008,2026-10-20,Storage,ING-015,1.39,722.8,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0009,2026-10-20,Daily Prep,ING-003,0.67,770.5,Over-prep,Head Chef,1,Baseline
+WST-0010,2026-10-20,Cooking/Portioning,ING-003,1.94,2231.0,Burnt/Remake,Cooks & Helpers,1,Baseline
+WST-0011,2026-10-20,Cooking/Portioning,ING-015,0.56,291.2,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0012,2026-10-20,Storage,ING-003,0.69,793.5,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0013,2026-10-21,Daily Prep,ING-012,1.44,273.6,Trim Waste,Head Chef,1,Baseline
+WST-0014,2026-10-21,Storage,ING-013,0.94,48.88,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0015,2026-10-21,Cooking/Portioning,ING-014,0.52,218.4,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0016,2026-10-21,Close,ING-002,0.93,353.4,Customer Return,Cooks & Helpers,1,Baseline
+WST-0017,2026-10-21,Daily Prep,ING-012,1.95,370.5,Over-prep,Head Chef,1,Baseline
+WST-0018,2026-10-21,Cooking/Portioning,ING-009,0.78,124.8,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0019,2026-10-22,Storage,ING-010,1.71,376.2,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0020,2026-10-22,Storage,ING-012,1.64,311.6,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0021,2026-10-22,Cooking/Portioning,ING-010,1.93,424.6,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0022,2026-10-22,Cooking/Portioning,ING-015,0.63,327.6,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0023,2026-10-22,Close,ING-012,1.54,292.6,Customer Return,Cooks & Helpers,1,Baseline
+WST-0024,2026-10-23,Daily Prep,ING-012,0.92,174.8,Over-prep,Head Chef,1,Baseline
+WST-0025,2026-10-23,Daily Prep,ING-002,0.44,167.2,Over-prep,Head Chef,1,Baseline
+WST-0026,2026-10-23,Storage,ING-013,1.51,78.52,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0027,2026-10-23,Close,ING-001,1.0,280.0,Spoilage/FIFO,Cooks & Helpers,1,Baseline
+WST-0028,2026-10-23,Daily Prep,ING-011,0.76,83.6,Over-prep,Head Chef,1,Baseline
+WST-0029,2026-10-23,Cooking/Portioning,ING-013,0.52,27.04,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0030,2026-10-23,Cooking/Portioning,ING-013,0.41,21.32,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0031,2026-10-24,Cooking/Portioning,ING-012,1.42,269.8,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0032,2026-10-24,Storage,ING-004,0.99,237.6,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0033,2026-10-24,Cooking/Portioning,ING-015,1.25,650.0,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0034,2026-10-24,Storage,ING-008,0.68,81.6,Spoilage/FIFO,Store & Purchase In-charge,1,Baseline
+WST-0035,2026-10-24,Close,ING-015,1.0,520.0,Customer Return,Cooks & Helpers,1,Baseline
+WST-0036,2026-10-24,Close,ING-001,1.9,532.0,Customer Return,Cooks & Helpers,1,Baseline
+WST-0037,2026-10-25,Cooking/Portioning,ING-004,1.44,345.6,Burnt/Remake,Cooks & Helpers,1,Baseline
+WST-0038,2026-10-25,Cooking/Portioning,ING-002,2.15,817.0,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0039,2026-10-25,Cooking/Portioning,ING-006,2.17,97.65,Burnt/Remake,Cooks & Helpers,1,Baseline
+WST-0040,2026-10-25,Daily Prep,ING-003,1.47,1690.5,Trim Waste,Head Chef,1,Baseline
+WST-0041,2026-10-25,Cooking/Portioning,ING-012,0.46,87.4,Portion Drift,Cooks & Helpers,1,Baseline
+WST-0042,2026-10-25,Close,ING-008,1.98,237.6,Over-prep,Cooks & Helpers,1,Baseline
+WST-0043,2026-10-26,Close,ING-004,1.35,324.0,Spoilage/FIFO,Cooks & Helpers,2,Baseline
+WST-0044,2026-10-26,Daily Prep,ING-006,1.81,81.45,Over-prep,Head Chef,2,Baseline
+WST-0045,2026-10-26,Daily Prep,ING-008,1.31,157.2,Over-prep,Head Chef,2,Baseline
+WST-0046,2026-10-26,Close,ING-003,0.74,851.0,Customer Return,Cooks & Helpers,2,Baseline
+WST-0047,2026-10-26,Close,ING-014,1.34,562.8,Customer Return,Cooks & Helpers,2,Baseline
+WST-0048,2026-10-26,Cooking/Portioning,ING-013,1.97,102.44,Burnt/Remake,Cooks & Helpers,2,Baseline
+WST-0049,2026-10-27,Daily Prep,ING-008,1.1,132.0,Over-prep,Head Chef,2,Baseline
+WST-0050,2026-10-27,Storage,ING-005,2.08,1164.8,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0051,2026-10-27,Storage,ING-008,2.0,240.0,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0052,2026-10-27,Storage,ING-001,1.44,403.2,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0053,2026-10-27,Cooking/Portioning,ING-006,0.76,34.2,Burnt/Remake,Cooks & Helpers,2,Baseline
+WST-0054,2026-10-28,Cooking/Portioning,ING-013,1.19,61.88,Portion Drift,Cooks & Helpers,2,Baseline
+WST-0055,2026-10-28,Storage,ING-003,0.68,782.0,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0056,2026-10-28,Storage,ING-010,1.41,310.2,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0057,2026-10-28,Storage,ING-009,1.03,164.8,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0058,2026-10-28,Cooking/Portioning,ING-003,2.1,2415.0,Portion Drift,Cooks & Helpers,2,Baseline
+WST-0059,2026-10-28,Cooking/Portioning,ING-003,0.53,609.5,Burnt/Remake,Cooks & Helpers,2,Baseline
+WST-0060,2026-10-29,Close,ING-003,0.45,517.5,Over-prep,Cooks & Helpers,2,Baseline
+WST-0061,2026-10-29,Storage,ING-007,0.5,20.0,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0062,2026-10-29,Close,ING-003,1.67,1920.5,Spoilage/FIFO,Cooks & Helpers,2,Baseline
+WST-0063,2026-10-29,Close,ING-006,0.96,43.2,Customer Return,Cooks & Helpers,2,Baseline
+WST-0064,2026-10-29,Daily Prep,ING-015,1.76,915.2,Over-prep,Head Chef,2,Baseline
+WST-0065,2026-10-29,Close,ING-003,0.57,655.5,Customer Return,Cooks & Helpers,2,Baseline
+WST-0066,2026-10-30,Storage,ING-005,1.63,912.8,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0067,2026-10-30,Close,ING-004,2.11,506.4,Spoilage/FIFO,Cooks & Helpers,2,Baseline
+WST-0068,2026-10-30,Daily Prep,ING-015,1.05,546.0,Trim Waste,Head Chef,2,Baseline
+WST-0069,2026-10-30,Daily Prep,ING-013,1.95,101.4,Trim Waste,Head Chef,2,Baseline
+WST-0070,2026-10-30,Cooking/Portioning,ING-008,0.45,54.0,Portion Drift,Cooks & Helpers,2,Baseline
+WST-0071,2026-10-30,Close,ING-006,1.26,56.7,Over-prep,Cooks & Helpers,2,Baseline
+WST-0072,2026-10-30,Daily Prep,ING-013,1.03,53.56,Trim Waste,Head Chef,2,Baseline
+WST-0073,2026-10-31,Storage,ING-014,1.69,709.8,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0074,2026-10-31,Storage,ING-009,1.57,251.2,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0075,2026-10-31,Cooking/Portioning,ING-007,1.46,58.4,Portion Drift,Cooks & Helpers,2,Baseline
+WST-0076,2026-10-31,Daily Prep,ING-009,0.69,110.4,Over-prep,Head Chef,2,Baseline
+WST-0077,2026-10-31,Close,ING-002,1.01,383.8,Spoilage/FIFO,Cooks & Helpers,2,Baseline
+WST-0078,2026-11-01,Close,ING-013,1.02,53.04,Customer Return,Cooks & Helpers,2,Baseline
+WST-0079,2026-11-01,Daily Prep,ING-011,1.61,177.1,Over-prep,Head Chef,2,Baseline
+WST-0080,2026-11-01,Close,ING-010,1.47,323.4,Over-prep,Cooks & Helpers,2,Baseline
+WST-0081,2026-11-01,Cooking/Portioning,ING-014,1.2,504.0,Burnt/Remake,Cooks & Helpers,2,Baseline
+WST-0082,2026-11-01,Cooking/Portioning,ING-002,1.48,562.4,Portion Drift,Cooks & Helpers,2,Baseline
+WST-0083,2026-11-01,Close,ING-008,1.56,187.2,Spoilage/FIFO,Cooks & Helpers,2,Baseline
+WST-0084,2026-11-01,Storage,ING-004,1.87,448.8,Spoilage/FIFO,Store & Purchase In-charge,2,Baseline
+WST-0085,2026-11-02,Daily Prep,ING-008,1.36,163.2,Over-prep,Head Chef,3,Baseline
+WST-0086,2026-11-02,Close,ING-010,1.2,264.0,Customer Return,Cooks & Helpers,3,Baseline
+WST-0087,2026-11-02,Daily Prep,ING-005,1.43,800.8,Trim Waste,Head Chef,3,Baseline
+WST-0088,2026-11-02,Cooking/Portioning,ING-012,2.17,412.3,Portion Drift,Cooks & Helpers,3,Baseline
+WST-0089,2026-11-03,Storage,ING-010,2.18,479.6,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0090,2026-11-03,Close,ING-014,0.93,390.6,Over-prep,Cooks & Helpers,3,Baseline
+WST-0091,2026-11-03,Cooking/Portioning,ING-001,1.67,467.6,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0092,2026-11-03,Cooking/Portioning,ING-014,0.91,382.2,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0093,2026-11-03,Storage,ING-007,1.66,66.4,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0094,2026-11-03,Close,ING-006,1.68,75.6,Customer Return,Cooks & Helpers,3,Baseline
+WST-0095,2026-11-04,Close,ING-009,0.78,124.8,Spoilage/FIFO,Cooks & Helpers,3,Baseline
+WST-0096,2026-11-04,Daily Prep,ING-003,0.74,851.0,Trim Waste,Head Chef,3,Baseline
+WST-0097,2026-11-04,Close,ING-014,1.15,483.0,Spoilage/FIFO,Cooks & Helpers,3,Baseline
+WST-0098,2026-11-04,Cooking/Portioning,ING-003,0.42,483.0,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0099,2026-11-04,Storage,ING-012,1.99,378.1,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0100,2026-11-04,Close,ING-002,0.65,247.0,Over-prep,Cooks & Helpers,3,Baseline
+WST-0101,2026-11-04,Close,ING-015,1.82,946.4,Spoilage/FIFO,Cooks & Helpers,3,Baseline
+WST-0102,2026-11-05,Daily Prep,ING-009,1.16,185.6,Trim Waste,Head Chef,3,Baseline
+WST-0103,2026-11-05,Close,ING-006,0.81,36.45,Spoilage/FIFO,Cooks & Helpers,3,Baseline
+WST-0104,2026-11-05,Close,ING-001,1.44,403.2,Customer Return,Cooks & Helpers,3,Baseline
+WST-0105,2026-11-05,Daily Prep,ING-007,2.07,82.8,Trim Waste,Head Chef,3,Baseline
+WST-0106,2026-11-05,Cooking/Portioning,ING-001,1.42,397.6,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0107,2026-11-05,Cooking/Portioning,ING-010,1.27,279.4,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0108,2026-11-05,Storage,ING-012,1.72,326.8,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0109,2026-11-06,Close,ING-002,1.34,509.2,Customer Return,Cooks & Helpers,3,Baseline
+WST-0110,2026-11-06,Storage,ING-008,1.54,184.8,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0111,2026-11-06,Storage,ING-010,0.49,107.8,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0112,2026-11-06,Cooking/Portioning,ING-008,1.22,146.4,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0113,2026-11-06,Close,ING-012,1.0,190.0,Customer Return,Cooks & Helpers,3,Baseline
+WST-0114,2026-11-06,Cooking/Portioning,ING-005,0.7,392.0,Portion Drift,Cooks & Helpers,3,Baseline
+WST-0115,2026-11-07,Cooking/Portioning,ING-011,1.25,137.5,Burnt/Remake,Cooks & Helpers,3,Baseline
+WST-0116,2026-11-07,Daily Prep,ING-011,2.18,239.8,Over-prep,Head Chef,3,Baseline
+WST-0117,2026-11-07,Storage,ING-008,0.55,66.0,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0118,2026-11-07,Storage,ING-005,0.64,358.4,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0119,2026-11-07,Cooking/Portioning,ING-014,0.86,361.2,Portion Drift,Cooks & Helpers,3,Baseline
+WST-0120,2026-11-07,Storage,ING-015,1.47,764.4,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0121,2026-11-08,Close,ING-013,0.72,37.44,Spoilage/FIFO,Cooks & Helpers,3,Baseline
+WST-0122,2026-11-08,Daily Prep,ING-003,1.84,2116.0,Trim Waste,Head Chef,3,Baseline
+WST-0123,2026-11-08,Storage,ING-002,2.14,813.2,Spoilage/FIFO,Store & Purchase In-charge,3,Baseline
+WST-0124,2026-11-08,Daily Prep,ING-013,2.19,113.88,Trim Waste,Head Chef,3,Baseline
+WST-0125,2026-11-08,Close,ING-011,1.19,130.9,Over-prep,Cooks & Helpers,3,Baseline
+WST-0126,2026-11-09,Daily Prep,ING-001,1.56,436.8,Trim Waste,Head Chef,4,Baseline
+WST-0127,2026-11-09,Storage,ING-003,1.24,1426.0,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0128,2026-11-09,Close,ING-008,1.74,208.8,Spoilage/FIFO,Cooks & Helpers,4,Baseline
+WST-0129,2026-11-09,Daily Prep,ING-011,1.67,183.7,Trim Waste,Head Chef,4,Baseline
+WST-0130,2026-11-09,Close,ING-003,1.35,1552.5,Spoilage/FIFO,Cooks & Helpers,4,Baseline
+WST-0131,2026-11-10,Storage,ING-015,1.84,956.8,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0132,2026-11-10,Close,ING-006,2.13,95.85,Customer Return,Cooks & Helpers,4,Baseline
+WST-0133,2026-11-10,Storage,ING-015,1.36,707.2,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0134,2026-11-10,Cooking/Portioning,ING-010,2.05,451.0,Portion Drift,Cooks & Helpers,4,Baseline
+WST-0135,2026-11-10,Cooking/Portioning,ING-005,0.88,492.8,Portion Drift,Cooks & Helpers,4,Baseline
+WST-0136,2026-11-10,Storage,ING-011,1.45,159.5,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0137,2026-11-10,Close,ING-012,0.84,159.6,Customer Return,Cooks & Helpers,4,Baseline
+WST-0138,2026-11-11,Cooking/Portioning,ING-006,1.39,62.55,Burnt/Remake,Cooks & Helpers,4,Baseline
+WST-0139,2026-11-11,Storage,ING-001,1.14,319.2,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0140,2026-11-11,Storage,ING-006,0.79,35.55,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0141,2026-11-11,Cooking/Portioning,ING-004,0.46,110.4,Portion Drift,Cooks & Helpers,4,Baseline
+WST-0142,2026-11-11,Storage,ING-010,1.58,347.6,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0143,2026-11-12,Storage,ING-002,1.94,737.2,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0144,2026-11-12,Daily Prep,ING-011,1.77,194.7,Trim Waste,Head Chef,4,Baseline
+WST-0145,2026-11-12,Daily Prep,ING-012,0.73,138.7,Over-prep,Head Chef,4,Baseline
+WST-0146,2026-11-12,Cooking/Portioning,ING-011,2.09,229.9,Portion Drift,Cooks & Helpers,4,Baseline
+WST-0147,2026-11-12,Close,ING-013,1.17,60.84,Spoilage/FIFO,Cooks & Helpers,4,Baseline
+WST-0148,2026-11-13,Cooking/Portioning,ING-013,0.53,27.56,Burnt/Remake,Cooks & Helpers,4,Baseline
+WST-0149,2026-11-13,Storage,ING-007,1.0,40.0,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0150,2026-11-13,Storage,ING-014,0.88,369.6,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0151,2026-11-13,Close,ING-008,2.16,259.2,Over-prep,Cooks & Helpers,4,Baseline
+WST-0152,2026-11-13,Daily Prep,ING-003,1.56,1794.0,Trim Waste,Head Chef,4,Baseline
+WST-0153,2026-11-13,Storage,ING-009,1.78,284.8,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0154,2026-11-14,Storage,ING-012,0.87,165.3,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0155,2026-11-14,Storage,ING-002,1.43,543.4,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0156,2026-11-14,Cooking/Portioning,ING-001,2.01,562.8,Portion Drift,Cooks & Helpers,4,Baseline
+WST-0157,2026-11-14,Daily Prep,ING-015,0.47,244.4,Over-prep,Head Chef,4,Baseline
+WST-0158,2026-11-14,Close,ING-003,1.66,1909.0,Spoilage/FIFO,Cooks & Helpers,4,Baseline
+WST-0159,2026-11-15,Storage,ING-008,1.18,141.6,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0160,2026-11-15,Storage,ING-001,1.09,305.2,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0161,2026-11-15,Close,ING-010,1.36,299.2,Over-prep,Cooks & Helpers,4,Baseline
+WST-0162,2026-11-15,Cooking/Portioning,ING-011,0.95,104.5,Portion Drift,Cooks & Helpers,4,Baseline
+WST-0163,2026-11-15,Storage,ING-006,1.36,61.2,Spoilage/FIFO,Store & Purchase In-charge,4,Baseline
+WST-0164,2026-11-15,Cooking/Portioning,ING-014,1.23,516.6,Burnt/Remake,Cooks & Helpers,4,Baseline
+WST-0165,2026-11-15,Cooking/Portioning,ING-003,1.4,1610.0,Burnt/Remake,Cooks & Helpers,4,Baseline
+WST-0166,2026-11-16,Daily Prep,ING-012,0.47,89.3,Trim Waste,Head Chef,5,Pilot
+WST-0167,2026-11-16,Storage,ING-008,0.26,31.2,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0168,2026-11-16,Close,ING-004,0.3,72.0,Customer Return,Cooks & Helpers,5,Pilot
+WST-0169,2026-11-17,Storage,ING-008,0.47,56.4,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0170,2026-11-17,Cooking/Portioning,ING-009,0.88,140.8,Portion Drift,Cooks & Helpers,5,Pilot
+WST-0171,2026-11-18,Storage,ING-006,0.24,10.8,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0172,2026-11-18,Storage,ING-002,0.35,133.0,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0173,2026-11-18,Close,ING-014,0.81,340.2,Customer Return,Cooks & Helpers,5,Pilot
+WST-0174,2026-11-19,Daily Prep,ING-001,0.71,198.8,Over-prep,Head Chef,5,Pilot
+WST-0175,2026-11-19,Close,ING-001,0.53,148.4,Customer Return,Cooks & Helpers,5,Pilot
+WST-0176,2026-11-20,Storage,ING-012,0.65,123.5,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0177,2026-11-20,Storage,ING-011,0.23,25.3,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0178,2026-11-20,Cooking/Portioning,ING-008,0.63,75.6,Burnt/Remake,Cooks & Helpers,5,Pilot
+WST-0179,2026-11-20,Storage,ING-002,0.55,209.0,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0180,2026-11-21,Daily Prep,ING-013,0.34,17.68,Over-prep,Head Chef,5,Pilot
+WST-0181,2026-11-21,Cooking/Portioning,ING-006,0.28,12.6,Portion Drift,Cooks & Helpers,5,Pilot
+WST-0182,2026-11-21,Daily Prep,ING-014,0.88,369.6,Trim Waste,Head Chef,5,Pilot
+WST-0183,2026-11-21,Daily Prep,ING-010,0.32,70.4,Over-prep,Head Chef,5,Pilot
+WST-0184,2026-11-22,Storage,ING-003,0.73,839.5,Spoilage/FIFO,Store & Purchase In-charge,5,Pilot
+WST-0185,2026-11-22,Daily Prep,ING-009,0.32,51.2,Trim Waste,Head Chef,5,Pilot
+WST-0186,2026-11-23,Storage,ING-002,0.75,285.0,Spoilage/FIFO,Store & Purchase In-charge,6,Pilot
+WST-0187,2026-11-23,Close,ING-001,0.82,229.6,Over-prep,Cooks & Helpers,6,Pilot
+WST-0188,2026-11-24,Storage,ING-003,0.85,977.5,Spoilage/FIFO,Store & Purchase In-charge,6,Pilot
+WST-0189,2026-11-24,Cooking/Portioning,ING-012,0.77,146.3,Portion Drift,Cooks & Helpers,6,Pilot
+WST-0190,2026-11-25,Daily Prep,ING-003,0.65,747.5,Over-prep,Head Chef,6,Pilot
+WST-0191,2026-11-25,Close,ING-004,0.86,206.4,Spoilage/FIFO,Cooks & Helpers,6,Pilot
+WST-0192,2026-11-25,Storage,ING-012,0.55,104.5,Spoilage/FIFO,Store & Purchase In-charge,6,Pilot
+WST-0193,2026-11-26,Cooking/Portioning,ING-007,0.2,8.0,Portion Drift,Cooks & Helpers,6,Pilot
+WST-0194,2026-11-26,Daily Prep,ING-002,0.89,338.2,Over-prep,Head Chef,6,Pilot
+WST-0195,2026-11-27,Cooking/Portioning,ING-008,0.74,88.8,Burnt/Remake,Cooks & Helpers,6,Pilot
+WST-0196,2026-11-27,Daily Prep,ING-001,0.34,95.2,Trim Waste,Head Chef,6,Pilot
+WST-0197,2026-11-28,Close,ING-003,0.31,356.5,Spoilage/FIFO,Cooks & Helpers,6,Pilot
+WST-0198,2026-11-28,Storage,ING-011,0.45,49.5,Spoilage/FIFO,Store & Purchase In-charge,6,Pilot
+WST-0199,2026-11-29,Close,ING-006,0.63,28.35,Spoilage/FIFO,Cooks & Helpers,6,Pilot
+WST-0200,2026-11-29,Close,ING-002,0.72,273.6,Over-prep,Cooks & Helpers,6,Pilot
+WST-0201,2026-11-30,Daily Prep,ING-013,0.22,11.44,Over-prep,Head Chef,7,Pilot
+WST-0202,2026-11-30,Storage,ING-015,0.36,187.2,Spoilage/FIFO,Store & Purchase In-charge,7,Pilot
+WST-0203,2026-11-30,Close,ING-010,0.43,94.6,Customer Return,Cooks & Helpers,7,Pilot
+WST-0204,2026-11-30,Daily Prep,ING-004,0.75,180.0,Trim Waste,Head Chef,7,Pilot
+WST-0205,2026-12-01,Daily Prep,ING-004,0.72,172.8,Over-prep,Head Chef,7,Pilot
+WST-0206,2026-12-01,Daily Prep,ING-015,0.35,182.0,Trim Waste,Head Chef,7,Pilot
+WST-0207,2026-12-01,Close,ING-008,0.24,28.8,Customer Return,Cooks & Helpers,7,Pilot
+WST-0208,2026-12-02,Daily Prep,ING-015,0.63,327.6,Over-prep,Head Chef,7,Pilot
+WST-0209,2026-12-02,Daily Prep,ING-006,0.3,13.5,Trim Waste,Head Chef,7,Pilot
+WST-0210,2026-12-02,Daily Prep,ING-005,0.34,190.4,Trim Waste,Head Chef,7,Pilot
+WST-0211,2026-12-03,Storage,ING-005,0.3,168.0,Spoilage/FIFO,Store & Purchase In-charge,7,Pilot
+WST-0212,2026-12-03,Close,ING-007,0.32,12.8,Spoilage/FIFO,Cooks & Helpers,7,Pilot
+WST-0213,2026-12-04,Daily Prep,ING-010,0.31,68.2,Trim Waste,Head Chef,7,Pilot
+WST-0214,2026-12-04,Daily Prep,ING-002,0.49,186.2,Over-prep,Head Chef,7,Pilot
+WST-0215,2026-12-04,Close,ING-010,0.53,116.6,Over-prep,Cooks & Helpers,7,Pilot
+WST-0216,2026-12-05,Cooking/Portioning,ING-012,0.5,95.0,Burnt/Remake,Cooks & Helpers,7,Pilot
+WST-0217,2026-12-05,Daily Prep,ING-006,0.5,22.5,Over-prep,Head Chef,7,Pilot
+WST-0218,2026-12-05,Daily Prep,ING-015,0.6,312.0,Over-prep,Head Chef,7,Pilot
+WST-0219,2026-12-06,Close,ING-001,0.89,249.2,Over-prep,Cooks & Helpers,7,Pilot
+WST-0220,2026-12-06,Storage,ING-009,0.48,76.8,Spoilage/FIFO,Store & Purchase In-charge,7,Pilot
+WST-0221,2026-12-07,Storage,ING-008,0.37,44.4,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0222,2026-12-07,Storage,ING-004,0.29,69.6,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0223,2026-12-07,Cooking/Portioning,ING-011,0.9,99.0,Burnt/Remake,Cooks & Helpers,8,Pilot
+WST-0224,2026-12-07,Storage,ING-011,0.41,45.1,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0225,2026-12-08,Close,ING-012,0.61,115.9,Customer Return,Cooks & Helpers,8,Pilot
+WST-0226,2026-12-08,Close,ING-013,0.3,15.6,Spoilage/FIFO,Cooks & Helpers,8,Pilot
+WST-0227,2026-12-08,Close,ING-013,0.81,42.12,Over-prep,Cooks & Helpers,8,Pilot
+WST-0228,2026-12-08,Close,ING-011,0.2,22.0,Customer Return,Cooks & Helpers,8,Pilot
+WST-0229,2026-12-09,Storage,ING-015,0.68,353.6,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0230,2026-12-09,Storage,ING-007,0.73,29.2,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0231,2026-12-09,Daily Prep,ING-010,0.82,180.4,Over-prep,Head Chef,8,Pilot
+WST-0232,2026-12-09,Storage,ING-015,0.24,124.8,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0233,2026-12-10,Cooking/Portioning,ING-010,0.23,50.6,Portion Drift,Cooks & Helpers,8,Pilot
+WST-0234,2026-12-10,Cooking/Portioning,ING-011,0.59,64.9,Burnt/Remake,Cooks & Helpers,8,Pilot
+WST-0235,2026-12-10,Storage,ING-003,0.89,1023.5,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0236,2026-12-11,Storage,ING-012,0.86,163.4,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0237,2026-12-11,Daily Prep,ING-006,0.45,20.25,Over-prep,Head Chef,8,Pilot
+WST-0238,2026-12-12,Close,ING-001,0.24,67.2,Spoilage/FIFO,Cooks & Helpers,8,Pilot
+WST-0239,2026-12-12,Cooking/Portioning,ING-008,0.55,66.0,Portion Drift,Cooks & Helpers,8,Pilot
+WST-0240,2026-12-12,Storage,ING-012,0.57,108.3,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0241,2026-12-13,Cooking/Portioning,ING-010,0.46,101.2,Portion Drift,Cooks & Helpers,8,Pilot
+WST-0242,2026-12-13,Storage,ING-015,0.82,426.4,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0243,2026-12-13,Storage,ING-007,0.83,33.2,Spoilage/FIFO,Store & Purchase In-charge,8,Pilot
+WST-0244,2026-12-13,Cooking/Portioning,ING-002,0.32,121.6,Burnt/Remake,Cooks & Helpers,8,Pilot

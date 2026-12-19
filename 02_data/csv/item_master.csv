@@ -1,0 +1,16 @@
+item_id,item_name,category,uom,unit_cost_inr,storage_zone,shelf_life_days,standard_yield_pct,is_high_risk
+ING-001,Chicken Breast (Boneless),Protein/Meat,kg,280.0,Walk-in Chiller,3,92.0,True
+ING-002,Paneer (Fresh),Dairy,kg,380.0,Walk-in Chiller,4,98.0,True
+ING-003,Salmon Fillet,Protein/Meat,kg,1150.0,Walk-in Chiller,2,88.0,True
+ING-004,Heavy Cream (Dairy),Dairy,litre,240.0,Walk-in Chiller,5,100.0,True
+ING-005,Butter (Unsalted),Dairy,kg,560.0,Walk-in Chiller,14,100.0,True
+ING-006,Tomatoes (Roma),Produce,kg,45.0,Walk-in Chiller,5,88.0,True
+ING-007,Onions (Red),Produce,kg,40.0,Dry Store,21,86.0,False
+ING-008,Bell Peppers (Assorted),Produce,kg,120.0,Walk-in Chiller,6,85.0,True
+ING-009,Baby Spinach,Produce,kg,160.0,Walk-in Chiller,3,82.0,True
+ING-010,Mushrooms (Button),Produce,kg,220.0,Walk-in Chiller,4,90.0,True
+ING-011,Basmati Rice (Aged),Dry Store,kg,110.0,Dry Store,180,100.0,False
+ING-012,Penne Pasta (Durum),Dry Store,kg,190.0,Dry Store,180,100.0,False
+ING-013,All-Purpose Flour,Dry Store,kg,52.0,Dry Store,180,100.0,False
+ING-014,Olive Oil (Pomace),Spices/Oils,litre,420.0,Dry Store,365,100.0,False
+ING-015,Mozzarella Cheese,Dairy,kg,520.0,Walk-in Chiller,10,98.0,True
