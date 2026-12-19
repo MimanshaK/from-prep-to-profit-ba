@@ -1,33 +1,33 @@
-recipe_line_id,menu_item,item_id,qty_per_portion,uom,notes
-RCP-001,Grilled Chicken Jus,ING-001,0.22,kg,Main boneless chicken breast portion
-RCP-002,Grilled Chicken Jus,ING-005,0.03,kg,Finishing jus emulsion
-RCP-003,Grilled Chicken Jus,ING-007,0.05,kg,Aromatic base for jus reduction
-RCP-004,Grilled Chicken Jus,ING-014,0.02,litre,Pan sear oil
-RCP-005,Truffle Mushroom Pasta,ING-012,0.14,kg,Dry pasta weight per portion
-RCP-006,Truffle Mushroom Pasta,ING-010,0.1,kg,Sauteed button mushrooms
-RCP-007,Truffle Mushroom Pasta,ING-004,0.08,litre,Cream sauce base
-RCP-008,Truffle Mushroom Pasta,ING-005,0.02,kg,Sauce gloss
-RCP-009,Truffle Mushroom Pasta,ING-015,0.03,kg,Melting cheese garnish
-RCP-010,Pan-Seared Salmon,ING-003,0.2,kg,Primary fillet portion
-RCP-011,Pan-Seared Salmon,ING-009,0.05,kg,Wilt-in greens bed
-RCP-012,Pan-Seared Salmon,ING-005,0.025,kg,Basting butter
-RCP-013,Pan-Seared Salmon,ING-014,0.015,litre,Skin-sear oil
-RCP-014,Paneer Tikka Roulade,ING-002,0.2,kg,Fresh paneer slab
-RCP-015,Paneer Tikka Roulade,ING-008,0.06,kg,Charred bell pepper stuffing
-RCP-016,Paneer Tikka Roulade,ING-006,0.05,kg,Spiced tomato reduction
-RCP-017,Paneer Tikka Roulade,ING-004,0.04,litre,Makhani finish
-RCP-018,Spinach & Ricotta Ravioli,ING-013,0.11,kg,Pasta dough flour
-RCP-019,Spinach & Ricotta Ravioli,ING-009,0.09,kg,Blanched spinach filling
-RCP-020,Spinach & Ricotta Ravioli,ING-015,0.08,kg,Proxy for ricotta (no ricotta in item_master)
-RCP-021,Spinach & Ricotta Ravioli,ING-005,0.02,kg,Emulsion butter
-RCP-022,Classic Margherita Flatbread,ING-013,0.18,kg,Flatbread dough base
-RCP-023,Classic Margherita Flatbread,ING-006,0.09,kg,Crushed tomato sauce
-RCP-024,Classic Margherita Flatbread,ING-015,0.12,kg,Shredded mozzarella topping
-RCP-025,Classic Margherita Flatbread,ING-014,0.02,litre,Dough & drizzle oil
-RCP-026,Herb Butter Garlic Rice,ING-011,0.15,kg,Aged basmati rice
-RCP-027,Herb Butter Garlic Rice,ING-005,0.03,kg,Herb butter
-RCP-028,Herb Butter Garlic Rice,ING-007,0.03,kg,Aromatic sauté
-RCP-029,Roasted Tomato Bisque,ING-006,0.28,kg,Roasted tomato base
-RCP-030,Roasted Tomato Bisque,ING-007,0.05,kg,Sweated aromatics
-RCP-031,Roasted Tomato Bisque,ING-004,0.05,litre,Cream swirl
-RCP-032,Roasted Tomato Bisque,ING-014,0.015,litre,Roasting oil
+recipe_line_id,menu_item,item_id,qty_per_portion,uom,notes,is_proxy
+RCP-001,Grilled Chicken Jus,ING-001,0.22,kg,Main boneless chicken breast portion,False
+RCP-002,Grilled Chicken Jus,ING-005,0.03,kg,Finishing jus emulsion,False
+RCP-003,Grilled Chicken Jus,ING-007,0.05,kg,Aromatic base for jus reduction,False
+RCP-004,Grilled Chicken Jus,ING-014,0.02,litre,Pan sear oil,False
+RCP-005,Truffle Mushroom Pasta,ING-012,0.14,kg,Dry pasta weight per portion,False
+RCP-006,Truffle Mushroom Pasta,ING-010,0.1,kg,Sauteed button mushrooms,False
+RCP-007,Truffle Mushroom Pasta,ING-004,0.08,litre,Cream sauce base,False
+RCP-008,Truffle Mushroom Pasta,ING-005,0.02,kg,Sauce gloss,False
+RCP-009,Truffle Mushroom Pasta,ING-015,0.03,kg,Melting cheese garnish,True
+RCP-010,Pan-Seared Salmon,ING-003,0.2,kg,Primary fillet portion,False
+RCP-011,Pan-Seared Salmon,ING-009,0.05,kg,Wilt-in greens bed,False
+RCP-012,Pan-Seared Salmon,ING-005,0.025,kg,Basting butter,False
+RCP-013,Pan-Seared Salmon,ING-014,0.015,litre,Skin-sear oil,False
+RCP-014,Paneer Tikka Roulade,ING-002,0.2,kg,Fresh paneer slab,False
+RCP-015,Paneer Tikka Roulade,ING-008,0.06,kg,Charred bell pepper stuffing,False
+RCP-016,Paneer Tikka Roulade,ING-006,0.05,kg,Spiced tomato reduction,False
+RCP-017,Paneer Tikka Roulade,ING-004,0.04,litre,Makhani finish,False
+RCP-018,Spinach & Ricotta Ravioli,ING-013,0.11,kg,Pasta dough flour,False
+RCP-019,Spinach & Ricotta Ravioli,ING-009,0.09,kg,Blanched spinach filling,False
+RCP-020,Spinach & Ricotta Ravioli,ING-015,0.08,kg,Proxy for ricotta (no ricotta in item_master) | Proxy for ricotta (no ricotta in item_master),True
+RCP-021,Spinach & Ricotta Ravioli,ING-005,0.02,kg,Emulsion butter,False
+RCP-022,Classic Margherita Flatbread,ING-013,0.18,kg,Flatbread dough base,False
+RCP-023,Classic Margherita Flatbread,ING-006,0.09,kg,Crushed tomato sauce,False
+RCP-024,Classic Margherita Flatbread,ING-015,0.12,kg,Shredded mozzarella topping,True
+RCP-025,Classic Margherita Flatbread,ING-014,0.02,litre,Dough & drizzle oil,False
+RCP-026,Herb Butter Garlic Rice,ING-011,0.15,kg,Aged basmati rice,False
+RCP-027,Herb Butter Garlic Rice,ING-005,0.03,kg,Herb butter,False
+RCP-028,Herb Butter Garlic Rice,ING-007,0.03,kg,Aromatic sauté,False
+RCP-029,Roasted Tomato Bisque,ING-006,0.28,kg,Roasted tomato base,False
+RCP-030,Roasted Tomato Bisque,ING-007,0.05,kg,Sweated aromatics,False
+RCP-031,Roasted Tomato Bisque,ING-004,0.05,litre,Cream swirl,False
+RCP-032,Roasted Tomato Bisque,ING-014,0.015,litre,Roasting oil,False
