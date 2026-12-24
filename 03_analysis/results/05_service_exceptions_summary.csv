@@ -1,0 +1,11 @@
+period,service_reason_code,sales_lines,is_86_flagged_lines,total_comp_or_return_inr
+Baseline,Quality,15,2,9650.0
+Baseline,Wrong Order,16,0,8980.0
+Baseline,Delay,12,2,8260.0
+Baseline,None,243,0,0.0
+Baseline,Stock-out,22,22,0.0
+Pilot,Quality,6,0,4050.0
+Pilot,Wrong Order,4,0,2600.0
+Pilot,Delay,5,0,2130.0
+Pilot,None,301,0,0.0
+Pilot,Stock-out,3,3,0.0

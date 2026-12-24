@@ -1,0 +1,10 @@
+period,weekday_name,stock_out_lines
+Baseline,Friday,6
+Baseline,Tuesday,5
+Baseline,Saturday,4
+Baseline,Monday,2
+Baseline,Sunday,2
+Baseline,Thursday,2
+Baseline,Wednesday,1
+Pilot,Saturday,2
+Pilot,Sunday,1

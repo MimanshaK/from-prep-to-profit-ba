@@ -18,6 +18,10 @@ I spent three years in professional kitchens, so I have seen food cost problems 
 - Waste is not recorded routinely, prep quantities are set by habit, and costs are reviewed only once a month in the P&L, which is too late to act on.
 - **Goal:** give the owner a simple weekly view of food cost % and waste, plus a process design and testable requirements that make waste visible and controllable.
 
+## Headline results (simulated)
+
+Across the 8-week simulated run (net sales ₹2,438,730.00; purchases ₹796,167.04 as a COGS proxy; total waste ₹81,479.70), food cost % improved from **34.86%** (Baseline, W1–W4) to **30.44%** (Pilot, W5–W8, **-4.42 pp**), dipping below 30.0% in W7 (29.8%) and W8 (29.1%). Waste cost fell **81.0%** (₹68,445.56 to ₹13,034.14), receiving short-weight losses fell **91.9%** (₹9,259.80 to ₹747.53), excess trim on 8 perishables fell **77.7%** (70.57 kg to 15.76 kg), and true stock-outs fell **86.4%** (22 to 3 lines; 4 Baseline rows had mismatched POS `is_86_flagged` tags totaling ₹2,940.00 in comps/returns).
+
 ## Status
 
 | Area | Status | Where |
@@ -27,8 +31,8 @@ I spent three years in professional kitchens, so I have seen food cost problems 
 | Elicitation approach (interview guide, observation checklist, assumed perspectives) | Done | `01_business_context/` |
 | As-Is and To-Be process maps with walkthrough | Done | `04_process_maps/` |
 | Simulated dataset, data dictionary, assumptions | Done | `02_data/` |
-| SQL and Excel analysis: baseline vs pilot | To do | `03_analysis/` (coming) |
-| One-page Power BI dashboard | To do | `06_dashboard/` (coming) |
+| SQL analysis & findings: baseline vs pilot | Done | `03_analysis/` (`00`–`06` SQL + `findings_summary.md`) |
+| One-page Power BI dashboard | In progress | `06_dashboard/` |
 | Business requirements, user stories, traceability | To do | `05_requirements/` (coming) |
 | Final report and executive summary | To do | `07_final_report/` (coming) |
 
@@ -38,6 +42,7 @@ I spent three years in professional kitchens, so I have seen food cost problems 
 2. **How the kitchen works today vs the improved version:** the two diagrams below, then [process_walkthrough.md](04_process_maps/process_walkthrough.md)
 3. **What I measure:** [kpi_dictionary.docx](01_business_context/kpi_dictionary.docx)
 4. **The data and its limits:** [data_dictionary.md](02_data/data_dictionary.md) and [assumptions_register.md](02_data/assumptions_register.md)
+5. **Verified SQL findings:** [findings_summary.md](03_analysis/findings_summary.md) and [03_analysis/README.md](03_analysis/README.md)
 
 ## Process maps
 
@@ -60,7 +65,7 @@ Red boxes are pain points; green boxes are controls.
 | KPI-03 | Waste value per week (₹) | Total waste cost per period / 4 weeks |
 | KPI-04 | Prep yield vs standard | Actual yield % vs standard yield % |
 | KPI-05 | Receiving shortage (₹) | Value invoiced but not received |
-| GR-01 | Guardrail: stock-out incidents | Service exceptions coded Stock-out |
+| GR-01 | Guardrail: stock-out incidents | Service exceptions coded `Stock-out` (audited separately from POS `is_86_flagged` mismatches) |
 
 Reducing waste must not cause more stock-outs, which is why GR-01 is tracked alongside the KPIs.
 
@@ -74,7 +79,7 @@ Reducing waste must not cause more stock-outs, which is why GR-01 is tracked alo
 | `daily_item_sales.csv` | 627 | Daily sales by dish and channel (dine-in, delivery) |
 | `purchases_receiving.csv` | 200 | Deliveries: invoiced vs received, scale checks, ad-hoc top-ups |
 | `prep_log.csv` | 448 | Planned vs raw vs usable prep, trim and yield |
-| `waste_log.csv` | 244 | Waste events with reason codes |
+| `waste_log.csv` | 244 | Waste events with reason codes (mixed `kg` and `litre` quantities; compare on ₹ cost) |
 | `recipes.csv` | 32 | Reference recipe quantities for the 8 dishes |
 
 ## From kitchen to Business Analyst
@@ -101,18 +106,20 @@ Reducing waste must not cause more stock-outs, which is why GR-01 is tracked alo
 | Process modelling and gap analysis | `04_process_maps/` |
 | KPI definition | `kpi_dictionary.docx` |
 | Data preparation and documentation | `02_data/` |
-| Analysis, dashboard, requirements, traceability, testing | Coming next |
+| BigQuery SQL validation, KPI analysis & findings | `03_analysis/` (`00`–`06` scripts, `findings_summary.md`) |
+| Dashboard, requirements, traceability, testing | `06_dashboard/` in progress; `05_requirements/` & `07_final_report/` next |
 
 ## Tools
 
-Excel, SQL (SQLite or BigQuery Sandbox), draw.io, Power BI Desktop, Word, GitHub. All free.
+Excel, SQL (BigQuery / SQLite), draw.io, Power BI Desktop, Word, GitHub. All free.
 
 ## Limitations (stated openly)
 
 - Everything is simulated. The size of the pilot improvement is illustrative and larger than real kitchens usually achieve in four weeks.
 - Stakeholder input is assumed from kitchen experience. No real interviews were conducted.
 - Purchases are used as a proxy for usage because there are no stock counts.
-- The prep log covers 8 perishable ingredients, not all 15.
+- Independent table generation means purchases and waste do not reconcile rupee-for-rupee in the food cost bridge.
+- The prep log covers 8 perishable ingredients (all `kg`), not all 15; `waste_log` mixes `kg` and `litre` units.
 - Recipe quantities are reference data and were not reconciled to purchases.
 - The 30% food cost target is an assumption, to be checked against a published benchmark.
 
@@ -122,10 +129,9 @@ I am **Mimansha Kalpasi**, a former chef moving into business analysis. I spent 
 
 I now bring that operational view to analytics. I hold the Google Data Analytics Professional Certificate and work with SQL, Power BI and Excel.
 
+- **Email:** mimansha2kalpasi@gmail.com
 - **LinkedIn:** [Mimansha Kalpasi](https://www.linkedin.com/in/mimansha-kalpasi-541956167/)
 - **First portfolio project:** [Cyclistic bike-share case study](https://github.com/MimanshaK/cyclistic-bike-share-case-study)
 - **GitHub:** [MimanshaK](https://github.com/MimanshaK)
 
-<!-- Optional: add your email here if you want recruiters to contact you directly -->
-
-*Last updated: 19 December 2026*
+*Last updated: 24 December 2026*

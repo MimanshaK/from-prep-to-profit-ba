@@ -1,0 +1,17 @@
+period,reason_code,stage,waste_events,total_waste_cost_inr
+Baseline,Spoilage/FIFO,Storage,46,18393.55
+Baseline,Spoilage/FIFO,Close,18,10047.03
+Baseline,Portion Drift,Cooking/Portioning,25,9527.74
+Baseline,Trim Waste,Daily Prep,15,9424.34
+Baseline,Burnt/Remake,Cooking/Portioning,19,8590.8
+Baseline,Customer Return,Close,16,5560.99
+Baseline,Over-prep,Daily Prep,17,4439.01
+Baseline,Over-prep,Close,9,2462.1
+Pilot,Spoilage/FIFO,Storage,26,5698.7
+Pilot,Over-prep,Daily Prep,13,2605.77
+Pilot,Trim Waste,Daily Prep,9,1239.4
+Pilot,Over-prep,Close,5,911.12
+Pilot,Customer Return,Close,7,821.9
+Pilot,Spoilage/FIFO,Close,6,686.85
+Pilot,Burnt/Remake,Cooking/Portioning,6,544.9
+Pilot,Portion Drift,Cooking/Portioning,7,525.5

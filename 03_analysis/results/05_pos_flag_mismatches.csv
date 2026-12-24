@@ -1,0 +1,5 @@
+sales_line_id,order_date,menu_item,service_reason_code,comp_or_return_inr
+ORD-00002,2026-10-19,Grilled Chicken Jus,Quality,580.0
+ORD-00060,2026-10-24,Pan-Seared Salmon,Delay,890.0
+ORD-00217,2026-11-08,Pan-Seared Salmon,Quality,890.0
+ORD-00271,2026-11-13,Grilled Chicken Jus,Delay,580.0

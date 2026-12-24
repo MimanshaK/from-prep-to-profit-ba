@@ -1,0 +1,17 @@
+period,item_name,standard_yield_pct,actual_yield_pct,total_raw_qty_kg,total_trim_loss_qty_kg,total_excess_trim_qty_kg
+Baseline,Tomatoes (Roma),88.0,80.53,136.46,26.5,10.12
+Baseline,Bell Peppers (Assorted),85.0,77.67,132.27,29.58,9.74
+Baseline,Salmon Fillet,88.0,81.04,132.22,25.16,9.29
+Baseline,Mushrooms (Button),90.0,83.38,135.69,22.63,9.06
+Baseline,Chicken Breast (Boneless),92.0,85.05,126.61,18.72,8.59
+Baseline,Baby Spinach,82.0,75.27,122.87,30.52,8.4
+Baseline,Onions (Red),86.0,78.67,106.75,22.94,7.99
+Baseline,Paneer (Fresh),98.0,91.65,117.45,9.71,7.36
+Pilot,Onions (Red),86.0,83.97,118.34,18.98,2.41
+Pilot,Baby Spinach,82.0,80.33,139.67,27.47,2.33
+Pilot,Mushrooms (Button),90.0,88.29,127.22,14.94,2.22
+Pilot,Salmon Fillet,88.0,86.02,107.38,15.11,2.22
+Pilot,Paneer (Fresh),98.0,96.05,105.86,4.18,2.06
+Pilot,Tomatoes (Roma),88.0,86.55,132.89,17.9,1.95
+Pilot,Bell Peppers (Assorted),85.0,83.5,102.06,16.73,1.42
+Pilot,Chicken Breast (Boneless),92.0,90.67,82.04,7.7,1.14

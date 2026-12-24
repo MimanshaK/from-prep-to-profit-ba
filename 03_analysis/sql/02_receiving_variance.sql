@@ -1,3 +1,17 @@
+-- ============================================================================
+-- File: 02_receiving_variance.sql (Simulated data)
+-- Project: From Prep to Profit: La Chambre Royale
+-- Business Question: Which suppliers drove short-weight receiving losses, and
+--   how did scale-check coverage and shortage rates shift between Baseline
+--   and Pilot?
+-- Grain: 1 row per period and supplier_name (8 rows total across 4 suppliers)
+-- KPI ID: KPI-02 (Receiving & Supplier Variance)
+-- How to read the result: Track scale_checked_deliveries / total_deliveries
+--   alongside short_weight_loss_inr (₹). Note that before/after totals do not
+--   by themselves prove causation—compare shortage rates within checked vs.
+--   unchecked deliveries (especially small Pilot unchecked n = 9).
+-- ============================================================================
+
 SELECT
   period,
   supplier_name,

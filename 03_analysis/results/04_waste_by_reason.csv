@@ -1,0 +1,13 @@
+period,reason_code,waste_events,total_waste_cost_inr
+Baseline,Spoilage/FIFO,64,28440.58
+Baseline,Portion Drift,25,9527.74
+Baseline,Trim Waste,15,9424.34
+Baseline,Burnt/Remake,19,8590.8
+Baseline,Over-prep,26,6901.11
+Baseline,Customer Return,16,5560.99
+Pilot,Spoilage/FIFO,32,6385.55
+Pilot,Over-prep,18,3516.89
+Pilot,Trim Waste,9,1239.4
+Pilot,Customer Return,7,821.9
+Pilot,Burnt/Remake,6,544.9
+Pilot,Portion Drift,7,525.5

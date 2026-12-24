@@ -1,0 +1,9 @@
+period,supplier_name,deliveries,scale_checked_deliveries,shortage_deliveries,short_weight_loss_inr,total_purchases_inr
+Baseline,Alpine Dairy Co.,32,10,14,5278.18,192195.56
+Baseline,GreenValley Farms,36,11,16,2045.91,62464.89
+Baseline,Metro Fresh Meats,16,4,5,1935.71,116519.27
+Baseline,Royal Wholesale Foods,16,16,0,0.0,53111.55
+Pilot,Alpine Dairy Co.,32,32,5,376.35,154146.82
+Pilot,Royal Wholesale Foods,16,9,4,242.65,36971.12
+Pilot,Metro Fresh Meats,16,16,1,70.13,129076.28
+Pilot,GreenValley Farms,36,34,1,58.4,51681.55
