@@ -28,20 +28,20 @@ Food cost fell below 30.0% in Week 7 (29.8%) and Week 8 (29.1%). Four Baseline P
 
 | Area | Status | Repository location |
 |---|---|---|
-| Business context, scope, and stakeholders | Done | `01_business_context/` |
-| KPI dictionary (5 KPIs + 1 guardrail) | Done | `01_business_context/kpi_dictionary.docx` |
-| Elicitation approach | Done | `01_business_context/` |
-| As-Is and To-Be process maps | Done | `04_process_maps/` |
-| Simulated dataset, dictionary, assumptions | Done | `02_data/` |
-| SQL analysis and findings | Done | `03_analysis/` |
-| Three-page Power BI dashboard | Done | `06_dashboard/` |
-| BRD, rules, stories, RTM, RAM, UAT, risks, change plan | Draft / In review | `05_requirements/` |
-| Final report | Draft / In review | `07_final_report/` (or `final.md`) |
+| Business context, scope, and stakeholders | Complete — Portfolio Artifact | `01_business_context/` |
+| KPI dictionary (5 KPIs + 1 guardrail) | Complete — Portfolio Artifact | `01_business_context/kpi_dictionary.docx` |
+| Elicitation approach | Complete — Portfolio Artifact | `01_business_context/` |
+| As-Is and To-Be process maps | Complete — Portfolio Artifact | `04_process_maps/` |
+| Simulated dataset, dictionary, assumptions | Complete — Portfolio Artifact | `02_data/` |
+| SQL analysis and findings | Complete — Portfolio Artifact | `03_analysis/` |
+| Three-page Power BI dashboard | Complete — Portfolio Artifact | `06_dashboard/` |
+| BRD, rules, stories, RTM, RAM, UAT, risks, change plan | Complete — Portfolio Artifact | `05_requirements/` |
+| Final report | Complete — Portfolio Artifact | `07_final_report/final.md` |
 
 ## Key limitations
 
 - Simulated data; no physical stock counts (purchases act as COGS proxy).
-- `Other Purchases` bridge gap (~₹11.5k) and waste % parity (16.13% -> 3.50%) should be verified against `03_analysis/results/`.
+- `Other Purchases` bridge gap (~₹11.5k) remains an unreconciled bridge item; Waste % of Purchases (16.13% -> 3.50%) is verified against `03_analysis/results/` exports.
 - `waste_log` mixes `kg` and `litre` units; prep log covers 8 perishables.
 - Scale-check and pilot comparisons show association, not proven causation.
 
@@ -49,4 +49,4 @@ Food cost fell below 30.0% in Week 7 (29.8%) and Week 8 (29.1%). Four Baseline P
 
 - **Email:** mimansha2kalpasi@gmail.com
 - **LinkedIn:** [Mimansha Kalpasi](https://www.linkedin.com/in/mimansha-kalpasi-541956167/)
-- **GitHub:** [MimanshaK](https://github.com/MimanshaK)
+- **GitHub:** [MimanshaK](https://github.com/MimanshaK) 

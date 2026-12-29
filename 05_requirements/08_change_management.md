@@ -2,7 +2,7 @@
 ## From Prep to Profit: La Chambre Royale
 
 **Project Type:** Simulated Business Analyst Case Study  
-**Status:** Draft
+**Status:** Complete — Portfolio Artifact
 
 ---
 
@@ -17,7 +17,7 @@ Support adoption of low-friction food-cost, receiving, FIFO, prep-yield, waste-l
 | Align | Pre-Pilot | Confirm KPI definitions, 30.0% target assumption, and simulation boundaries | Restaurant Owner, BA |
 | Equip | Week 4–5 | Print date/FIFO labels, standardize prep sheets, verify scales, configure POS reason codes | Store / Purchase Manager, Head Chef |
 | Pilot | Weeks 5–8 | Execute daily scale checks, FIFO placement, prep vs. actual logging, and `Stock-out` coding | Kitchen & Receiving Team |
-| Sustain | Post-Pilot | Run Monday 15-minute KPI reviews; reconcile `Other Purchases` and verify waste % against exports | Restaurant Owner, Head Chef |
+| Sustain | Post-Pilot | Run Monday 15-minute KPI reviews; reconcile `Other Purchases` and monitor ongoing waste % | Restaurant Owner, Head Chef |
 
 ## 3. Resistance Mitigation
 

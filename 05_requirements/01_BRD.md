@@ -3,7 +3,7 @@
 
 **Project:** Food Cost and Food Waste Control  
 **Document Version:** 1.1  
-**Status:** Draft  
+**Status:** Complete — Portfolio Artifact  
 **Author:** Mimansha Kalpasi  
 **Project Type:** Simulated Business Analyst Case Study
 
@@ -64,7 +64,7 @@ Live POS/inventory integration, real stakeholder sign-off, physical stock-count 
 | Metric | Baseline (W1–W4) | Pilot (W5–W8) | Evaluation |
 |---|---:|---:|---|
 | Food Cost % | 34.86% | 30.44% | -4.42 pp (Weeks 7–8 < 30%) |
-| Waste Cost | ₹68,445.56 | ₹13,034.14 | -81.0% (verify 16.13% -> 3.50% vs. exports) |
+| Waste Cost | ₹68,445.56 | ₹13,034.14 | -81.0% (Waste % of purchases: 16.13% -> 3.50%) |
 | Receiving Short-Weight Loss | ₹9,259.80 | ₹747.53 | -91.9% (association, not proven causation) |
 | Excess Trim (8 perishables) | 70.57 kg | 15.76 kg | -77.7% |
 | True Stock-Out Incidents | 22 | 3 | -86.4% (4 POS rows / ₹2,940.00 audited separately) |
