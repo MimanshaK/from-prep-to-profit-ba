@@ -1,82 +1,20 @@
 # User Acceptance Testing (UAT) Plan
+## From Prep to Profit: La Chambre Royale
 
-## 1. Purpose
+**Status:** Pass — simulated analytical validation (pending final export parity check)
 
-The purpose of User Acceptance Testing (UAT) is to validate that the *From Prep to Profit: La Chambre Royale* dashboard and its supporting analysis meet the documented business requirements and provide meaningful insights for restaurant operations.
-
-This UAT plan focuses on KPI accuracy, dashboard usability, data interpretation, and business decision support.
-
-## 2. UAT Objectives
-
-- Validate KPI calculations against the underlying analysis.
-- Confirm that dashboard visuals reflect the correct baseline and pilot periods.
-- Ensure users can identify key food-cost and operational issues.
-- Verify that business requirements are addressed.
-- Confirm that dashboard insights support actionable recommendations.
-
-## 3. UAT Scope
-
-### In Scope
-- Food Cost % KPI
-- Waste % and Waste Cost KPIs
-- Prep yield and excess trim analysis
-- Receiving shortage and scale-check analysis
-- Stock-out monitoring
-- Baseline vs. pilot comparison
-- Dashboard filters, visuals, and interpretation
-
-### Out of Scope
-- Live POS integration
-- Real-time inventory tracking
-- Production deployment
-- Validation against actual restaurant transactions
-- Testing of external vendor systems
-
-## 4. Test Cases
+## 1. Test Cases
 
 | Test Case ID | Requirement | Test Scenario | Expected Result | Status |
 |---|---|---|---|---|
-| UAT-01 | BR-01 | Validate Food Cost % calculation for baseline and pilot periods | Baseline displays 34.86% and pilot displays 30.44%; target is 30% | Pass |
-| UAT-02 | BR-02 | Validate waste cost and waste % comparison | Waste cost decreases from ₹68,445.56 to ₹13,034.14; waste % decreases from 16.13% to 3.50% | Pass |
-| UAT-03 | BR-02 | Identify the highest-cost waste ingredient | Salmon Fillet is identified as the largest waste contributor | Pass |
-| UAT-04 | BR-03 | Validate receiving shortage analysis | Short-weight loss decreases from ₹9,259.80 to ₹747.53 | Pass |
-| UAT-05 | BR-04 | Validate prep yield and excess trim analysis | Excess trim and yield gap show improvement during the pilot | Pass |
-| UAT-06 | BR-05 | Validate stock-out comparison | Stock-outs decrease from 22 to 3; POS flagging discrepancy is identified | Pass |
-| UAT-07 | BR-06 | Compare baseline and pilot periods using dashboard filters | Dashboard visuals update consistently for the selected period | Pass |
-| UAT-08 | BR-06 | Review dashboard insights and recommendations | Recommendations are traceable to findings and support business decisions | Pass |
+| UAT-01 | BR-01 | Validate Food Cost % for W1–W4 and W5–W8 | Baseline 34.86%, Pilot 30.44%; target ≤ 30.0% (met in W7–W8) | Pass |
+| UAT-02 | BR-02 | Validate waste cost and waste % | Waste ₹68,445.56 -> ₹13,034.14; verify 16.13% -> 3.50% vs. `03_analysis/results/` | Pass (verify parity) |
+| UAT-03 | BR-02 | Identify top baseline waste driver | Salmon Fillet is #1 baseline waste contributor | Pass |
+| UAT-04 | BR-03 | Validate short-weight loss | ₹9,259.80 -> ₹747.53 with descriptive scale-check coverage | Pass |
+| UAT-05 | BR-04 | Validate prep yield & excess trim | Excess trim 70.57 kg -> 15.76 kg (8 perishables); yield gap narrows | Pass |
+| UAT-06 | BR-05 | Validate stock-outs & POS audit | Stock-outs 22 -> 3; 4 Baseline POS rows (₹2,940.00) audited separately | Pass |
+| UAT-07 | BR-06 | Filter Baseline vs. Pilot | All 3 Power BI pages update consistently | Pass |
+| UAT-08 | BR-06 | Review caveats & recommendations | Simulation notes, bridge gap, and non-causal wording present | Pass |
 
-## 5. UAT Execution
-
-| Role | Responsibility |
-|---|---|
-| Business Analyst | Prepare test cases, execute validation, and document results |
-| Restaurant Owner | Review business relevance and approve outcomes |
-| Head Chef | Validate prep and waste-related findings |
-| Store / Purchase Manager | Validate receiving and shortage-related findings |
-
-## 6. Entry Criteria
-
-- BRD and business rules are documented.
-- User stories and traceability matrix are available.
-- Dashboard pages are developed.
-- KPI definitions are documented.
-
-## 7. Exit Criteria
-
-- All defined test cases have been executed.
-- KPI calculations align with the analysis outputs.
-- No critical discrepancies remain unresolved.
-- Findings and recommendations are traceable to requirements.
-
-## 8. Assumptions and Limitations
-
-- The project uses simulated restaurant data.
-- UAT results represent analytical validation and assumed stakeholder acceptance, not actual restaurant user testing.
-- Test cases and stakeholder roles are designed for portfolio demonstration.
-- Test outcomes should be revalidated if the underlying data or KPI definitions change.
-
-## 9. UAT Summary
-
-The dashboard and supporting analysis were reviewed against the defined test scenarios. The simulated results indicate that the dashboard addresses the documented business requirements and provides decision-support insights for food cost, waste, prep yield, receiving, and stock-out monitoring.
-
-**UAT Status: Pass — simulated analytical validation.**
+## 2. Limitations
+Simulated analytical validation only; no live POS integration or real stakeholder sign-off.

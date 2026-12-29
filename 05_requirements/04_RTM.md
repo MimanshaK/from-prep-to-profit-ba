@@ -1,48 +1,27 @@
-# Responsibility Assignment Matrix (RAM)
+# Requirements Traceability Matrix (RTM)
+## From Prep to Profit: La Chambre Royale
+
+**Project:** Food Cost and Food Waste Control  
+**Document Version:** 1.0  
+**Status:** Draft  
+**Author:** Mimansha Kalpasi  
+**Project Type:** Simulated Business Analyst Case Study
+
+---
 
 ## 1. Purpose
 
-This Responsibility Assignment Matrix (RAM) defines the roles and responsibilities of key stakeholders involved in the *From Prep to Profit: La Chambre Royale* project.
+This Requirements Traceability Matrix maps each business requirement (`BR-01`–`BR-06`) to business rules, user stories, KPI/SQL/Power BI deliverables, and UAT test cases.
 
-The RACI framework clarifies accountability for business activities, requirements, analysis, implementation, and validation.
+---
 
-## 2. RACI Definitions
+## 2. Traceability Matrix
 
-| Code | Meaning | Description |
-|---|---|---|
-| R | Responsible | Performs the task |
-| A | Accountable | Owns the final decision or outcome |
-| C | Consulted | Provides input or expertise |
-| I | Informed | Receives updates |
-
-## 3. Responsibility Matrix
-
-| Project Activity | Business Analyst | Restaurant Owner | Head Chef | Store / Purchase Manager | POS Vendor |
-|---|---|---|---|---|---|
-| Define business problem and objectives | R | A | C | C | I |
-| Define KPIs and success criteria | R | A | C | C | I |
-| Document current-state process | R | A | C | C | I |
-| Identify operational pain points | R | A | C | C | I |
-| Gather and document requirements | R | A | C | C | C |
-| Define business rules | R | A | C | C | C |
-| Analyze food cost and waste data | R | A | C | C | I |
-| Develop prep planning recommendations | C | A | R | C | I |
-| Define receiving and weighing controls | C | A | C | R | I |
-| Define POS stock-out flag correction | R | A | C | I | R |
-| Develop dashboard and reports | R | A | C | C | I |
-| Validate dashboard KPIs | R | A | C | C | I |
-| Conduct user acceptance testing | R | A | R | R | C |
-| Review pilot performance | R | A | C | C | I |
-| Prepare final project documentation | R | A | C | C | I |
-
-## 4. Governance Notes
-
-- The Business Analyst is responsible for analysis, documentation, dashboard development, and traceability.
-- The Restaurant Owner is accountable for business decisions and project outcomes.
-- The Head Chef and Store / Purchase Manager provide operational input and support validation.
-- The POS Vendor is consulted for system-related changes and POS rule implementation.
-- Stakeholder roles are assumed for this simulated case study and have not been validated through actual interviews.
-
-## 5. Project Context
-
-This RAM is created for a simulated restaurant business analytics project. It demonstrates how responsibilities could be assigned in a real restaurant improvement initiative.
+| BR ID | Business Requirement | Business Rules | User Stories | KPI / Analytics Basis | Power BI Page | UAT ID |
+|---|---|---|---|---|---|---|
+| BR-01 | Monitor Food Cost % against 30.0% target | BRL-01, BRL-02, BRL-14, BRL-15 | US-01, US-06, US-08 | KPI-01 (`purchases / net_sales * 100`) | Executive Overview | UAT-01 |
+| BR-02 | Identify and quantify waste by reason and ingredient | BRL-03, BRL-04, BRL-05, BRL-10, BRL-17 | US-02, US-07 | KPI-02, KPI-03 | Waste & Receiving | UAT-02, UAT-03 |
+| BR-03 | Detect receiving shortages vs. invoiced quantities | BRL-06, BRL-07, BRL-08 | US-03 | KPI-05 + scale-check rate | Waste & Receiving | UAT-04 |
+| BR-04 | Improve prep planning using demand & standard yields | BRL-09, BRL-10 | US-04 | KPI-04 + excess trim (kg) | Prep & Kitchen Ops | UAT-05 |
+| BR-05 | Monitor stock-outs alongside waste reduction | BRL-11, BRL-12, BRL-13 | US-05, US-09 | GR-01 + POS `is_86_flagged` audit | Prep & Kitchen Ops | UAT-06 |
+| BR-06 | Compare Baseline (W1–W4) vs. Pilot (W5–W8) | BRL-14, BRL-15, BRL-16 | US-06, US-07, US-08 | All KPIs + bridge & caveats | All 3 pages | UAT-07, UAT-08 |

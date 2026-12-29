@@ -1,4 +1,5 @@
 # Responsibility Assignment Matrix (RAM)
+## From Prep to Profit: La Chambre Royale
 
 ## 1. Purpose
 
@@ -38,7 +39,7 @@ This Responsibility Assignment Matrix defines the roles and responsibilities of 
 - The Business Analyst is responsible for analysis, requirements documentation, dashboard development, and traceability.
 - The Restaurant Owner is accountable for business decisions and project outcomes.
 - The Head Chef and Store / Purchase Manager provide operational input and support validation.
-- The POS Vendor is responsible for system-level implementation activities, subject to agreement.
+- The POS Vendor is consulted on requirements and business rules, and responsible for POS stock-out flag correction subject to agreement.
 - Stakeholder roles are assumed for this simulated case study and have not been validated through actual interviews.
 
 ## 5. Project Context
