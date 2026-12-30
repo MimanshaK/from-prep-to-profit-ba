@@ -1,3 +1,4 @@
+sql
 -- ============================================================================
 -- File: 00_data_validation.sql (Simulated data)
 -- Project: From Prep to Profit: La Chambre Royale
@@ -13,7 +14,9 @@
 
 -- 1. Row counts across all 6 tables
 -- Expected result: daily_item_sales=627, item_master=15, prep_log=448,
---   purchases_receiving=200, recipes=32, waste_log=244 [verify in BigQuery].
+--   purchases_receiving=200, recipes=32, waste_log=244.
+-- Expected counts are documented for portfolio QA; confirm against the
+-- current BigQuery dataset before treating them as validated.
 SELECT 'daily_item_sales' AS table_name, COUNT(*) AS row_count FROM `from-prep-to-profit.la_chambre_royale.daily_item_sales`
 UNION ALL SELECT 'item_master', COUNT(*) FROM `from-prep-to-profit.la_chambre_royale.item_master`
 UNION ALL SELECT 'prep_log', COUNT(*) FROM `from-prep-to-profit.la_chambre_royale.prep_log`
@@ -85,7 +88,9 @@ SELECT
    WHERE NOT ((period = 'Baseline' AND week_no BETWEEN 1 AND 4) OR (period = 'Pilot' AND week_no BETWEEN 5 AND 8))) AS mismatch_waste;
 
 -- 8. Allowed values check for waste_log.stage and waste_log.reason_code
--- Expected result: Both invalid counts = 0 [verify exact enum list in BigQuery].
+-- Expected result: Both invalid counts = 0.
+-- The allowed enum values below are the documented values used in this
+-- simulated dataset; verify them against BigQuery if the dataset is updated.
 SELECT
   (SELECT COUNT(*) FROM `from-prep-to-profit.la_chambre_royale.waste_log`
    WHERE stage IS NULL OR stage NOT IN ('Storage', 'Daily Prep', 'Cooking/Portioning', 'Close')) AS invalid_stage_count,
