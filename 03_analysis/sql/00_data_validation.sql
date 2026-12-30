@@ -1,4 +1,3 @@
-sql
 -- ============================================================================
 -- File: 00_data_validation.sql (Simulated data)
 -- Project: From Prep to Profit: La Chambre Royale
